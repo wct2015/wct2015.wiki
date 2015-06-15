@@ -1,7 +1,6 @@
-Welcome to the wct2015 wiki!
-これは WordCamp Tokyo 2015 のテーマ開発において必要な情報をまとめた Wiki です。もし必要な情報が wct2015 の Wiki に載っていない場合、Google スプレッドシートを参照してください。
+※ もし必要な情報が wct2015 の Wiki に載っていない場合、Google スプレッドシートを参照してください。
 
-## Page Index
+## 制作にあたって
 
 ### 日本語
 
@@ -15,15 +14,10 @@ Welcome to the wct2015 wiki!
 
 - [Setup Environment](https://github.com/featherplain/wct2015/wiki/Setup-Environment)
 
-## WordCamp Tokyo 2015 のテーマ
-
-/* 後で追加 */
-
-## 使用する親テーマ
+### 使用するテーマ
 
 - Twentythirteen
-
-本環境では Jetpack のカスタム CSS を使って twentythirteen のスタイルを無効化します。
+  - Jetpack で twentythirteen のスタイルを無効化してカスタム CSS を設定します。
 
 ### 注意事項
 
