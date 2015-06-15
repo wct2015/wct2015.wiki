@@ -1,4 +1,5 @@
 Welcome to the wct2015 wiki!
+これは WordCamp Tokyo 2015 のテーマ開発において必要な情報をまとめた Wiki です。もし必要な情報が wct2015 の Wiki に載っていない場合、Google スプレッドシートを参照してください。
 
 ## Page Index
 
