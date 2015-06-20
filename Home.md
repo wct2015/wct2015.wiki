@@ -16,8 +16,8 @@
 
 ### 使用するテーマ
 
-- Twentythirteen
-  - Jetpack で twentythirteen のスタイルを無効化してカスタム CSS を設定します。
+- WordCamp Base Redux
+　- デフォルトで必要最低限スタイルが当てられているので、これを継承して、Jetpack で スタイルを上書きする形でカスタム CSS を設定します。
 
 ### 注意事項
 
