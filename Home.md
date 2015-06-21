@@ -18,8 +18,6 @@
 
 デフォルトで必要最低限スタイルが当てられているので、これを継承して、Jetpack で スタイルを上書きする形でカスタム CSS を設定します。
 
-- [WordCamp Montreal 2015](https://montreal.wordcamp.org/2015/)
-
 ### 注意事項
 
 [dploy.io](http://dploy.io) を利用してこのリポジトリの master ブランチの変更をテストサイトに自動デプロイするように設定しています。作業時は**必ず master からブランチを切って**作業するようにしてください。master への push, merge, pull request は必ずテストで検証してから行ってください。
