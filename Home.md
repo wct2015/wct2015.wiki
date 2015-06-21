@@ -24,5 +24,4 @@
 
 ### 注意事項
 
-- JavaScript, PHP は使用不可
-- CSS のみでカスタマイズ
+[dploy.io](http://dploy.io) を利用してこのリポジトリの master ブランチの変更をテストサイトに自動デプロイするように設定しています。作業時は**必ず master からブランチを切って**作業するようにしてください。master への push, merge, pull request は必ずテストで検証してから行ってください。
