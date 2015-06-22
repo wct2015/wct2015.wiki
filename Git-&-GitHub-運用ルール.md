@@ -1,6 +1,7 @@
 ## 運用方法
 
-本リポジトリは GitHub Flow を採用する
+- 本リポジトリは GitHub Flow を採用する
+- Git で管理するのはテーマのみ
 
 ### branch
 * master : メインブランチ
@@ -14,11 +15,40 @@
 	
 ### 作業手順
 1. 各自ローカルリポジトリの master にチェックアウト
-2. `git pull` （新たに作業用ブランチを切る前に必ずリポジトリを最新化すること）
-3. `git checkout -b <new branch name>` (作業ブランチの派生元は必ず master とする)
-4. `git add <file name>` or `git add -A`
-5. `git commit -m “commit message”`
-6. `git push`
+2. 新たに作業用ブランチを切る前に必ずリポジトリを最新化すること
+
+    ```
+    $ git pull
+    ```
+
+3. master ブランチからトピックブランチを切る
+
+    ```
+    $ git checkout -b <new branch name>
+    ```
+
+4. 作業が完了したら、変更内容をステージングにあげる
+
+    ```
+    $ git add <file name>
+
+    or
+
+    $ git add -A
+    ```
+
+5. 担当した issue 番号をコミットメッセージの末尾に付与して、コミット
+
+    ```
+    $ git commit -m “set variables in _config.scss #12”
+    ```
+
+6. push する
+
+    ```
+    $ git push
+    ```
+
 7. プルリクエスト作成、マージ
 
 #### ブランチ名の付け方
@@ -26,14 +56,12 @@
 /* 後で追記 */
 
 #### コミットと issue の紐付け
-* 1つの issue に対して切るブランチは1つ
+* ひとつの issue に対して切るブランチは1つ
 * issue がクローズまたは master にマージ後はそのブランチでは作業しない
 
 コミットメッセージにはそのコミットがどの issue の対応をしていたのかが分かるようにするため、 issue 番号を付与し、作業内容を簡潔に記述すること	
 
-	例1 : $ git commit -m “set variables at _config.scss #12”
-
-issue 番号(#12)をクリックすると該当する issue を参照することができる
+	例1 : $ git commit -m “set variables in _config.scss #12”
 
 ### プルリクエストについて
 #### 手順（後に作成）
