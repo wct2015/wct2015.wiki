@@ -10,7 +10,7 @@
 
 #### WordCamp Base Redux
 
-デフォルトで必要最低限スタイルが当てられているので、これを継承して、Jetpack で スタイルを上書きする形でカスタム CSS を設定します。
+デフォルトで必要最低限スタイルが当てられているので、これを継承して、Jetpack で スタイルを上書きする形でカスタム CSS を設定
 
 #### 参考サイト
 
@@ -20,7 +20,6 @@
 - [https://montreal.wordcamp.org/2015/](https://montreal.wordcamp.org/2015/)
 
 あたりがウィジェットをうまく使ってきれいに作られているので、参考にする
-
 その他の WordCamp サイトは[こちら](https://github.com/featherplain/wct2015/wiki/%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99)
 
 ### 注意事項
