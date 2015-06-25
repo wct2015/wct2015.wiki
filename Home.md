@@ -8,7 +8,7 @@
 
 ### 使用するテーマ
 
-**WordCamp Base Redux**
+#### WordCamp Base Redux
 
 デフォルトで必要最低限スタイルが当てられているので、これを継承して、Jetpack で スタイルを上書きする形でカスタム CSS を設定します。
 
@@ -16,8 +16,8 @@
 
 同じ WordCamp Base で作られたものだと、
 
-[https://la.wordcamp.org/2015/](https://la.wordcamp.org/2015/)
-[https://montreal.wordcamp.org/2015/](https://montreal.wordcamp.org/2015/)
+- [https://la.wordcamp.org/2015/](https://la.wordcamp.org/2015/)
+- [https://montreal.wordcamp.org/2015/](https://montreal.wordcamp.org/2015/)
 
 あたりがウィジェットをうまく使ってきれいに作られているので、参考にする
 
