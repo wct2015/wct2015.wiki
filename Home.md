@@ -14,7 +14,7 @@
 
 #### 参考サイト
 
-同じ WordCamp Base で作られたものだと、
+同テーマで作られたものだと、
 
 - [https://la.wordcamp.org/2015/](https://la.wordcamp.org/2015/)
 - [https://montreal.wordcamp.org/2015/](https://montreal.wordcamp.org/2015/)
