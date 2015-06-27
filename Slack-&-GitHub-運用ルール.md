@@ -8,7 +8,7 @@
 
 ### GitHub からの通知
 
-#gh-notificationsにて、以下の場合に通知が来るように設定
+`#gh-notifications` にて、以下の場合に通知が来るように設定
 
 - issue
     - オープン / クローズ時
