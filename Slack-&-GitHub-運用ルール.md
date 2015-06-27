@@ -45,6 +45,7 @@
 ### 3. issue
 
 * 仕様・要件が確定したものから登録
+
 * バグ報告
 * ラベル : `bug` `content` `design` `rule` `hotfix` `priorityHigh` `priorityLow` `refactor` `wontfix`
 
