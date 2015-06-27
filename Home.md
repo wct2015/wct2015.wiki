@@ -23,6 +23,8 @@
 
 その他の WordCamp サイトは[こちら](https://github.com/featherplain/wct2015/wiki/%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99)
 
+Foundation のドキュメント: [http://foundation.zurb.com/docs/](http://foundation.zurb.com/docs/)
+
 ### 注意事項
 
 [dploy.io](http://dploy.io) を利用してこのリポジトリの master ブランチの変更をテストサイトに自動デプロイするように設定しています。作業時は**必ず master からブランチを切って**作業するようにしてください。master への push, merge, pull request は必ずテストで検証してから行ってください。
