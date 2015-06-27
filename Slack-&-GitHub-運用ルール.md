@@ -55,11 +55,9 @@
 - description
 - To Do リスト(あったりなかったり)
 
-    ```
     - [ ] wapuu
     - [ ] nobori
     - [ ] background
-    ```
 
 - 稼働時間
     - 参考程度に見てもらえれば OK
