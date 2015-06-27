@@ -92,6 +92,9 @@
 
 リモートに push 後、Pull Request を作成
 
+- やったこと
+- 連絡事項があれば記載
+
 #### 作業が未完了の場合
 
 リモートに push 後、`[WIP]` をつけて Pull Request を作成
