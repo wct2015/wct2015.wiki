@@ -4,7 +4,6 @@
 
 - #general
 - #gh-notifications: GitHub からの通知用
-- その他、他班の人と連携する場合はチャンネル作る、かも
 
 ### 2. GitHub からの通知
 
