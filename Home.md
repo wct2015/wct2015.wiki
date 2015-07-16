@@ -1,3 +1,34 @@
+## WordCamp Tokyo 2015 のテーマ
+
+### More Publishing
+
+[開催概要 | WordCamp Tokyo 2015](https://tokyo.wordcamp.org/2015/)より
+
+>WordPress は、貧富の差や国や世代を超えて発信(publish)できる環境をつくることで、全ての人が場所やデバイスに縛られずに情報発信ができる世界を目指しています。
+>
+>>Automattic’s mission has always been very aligned with WordPress itself, which is to democratise publishing.
+>
+>>[On a mission to democratise publishing – Matt Mullenweg interview](http://www.theguardian.com/media-network/media-network-blog/2013/sep/03/democratise-publishing-matt-mullenwegg-cloud)
+
+>WordPress の根本にある「パブリッシングの民主化」というミッションを自らが率先して様々な形で発信し、まだ発信をしていない人が発信をするきっかけや、発信することの素晴らしさや楽しさやコツなどを知ってもらえる WordCamp Tokyo にしたい。
+>
+>そんな思いを込めて、「More Publishing」というテーマに決定しました。
+
+- ブログを書きたい
+- テーマやプラグインを開発したい
+
+など、来場者が何らかの形で、自分なりの方法で「発信したい」と思ってもらえるように目指す
+
+### 今年のわぷー
+
+### テーマカラー
+
+- 白 `#ffffff`
+- 黒 `#000000`
+- 瑠璃紺(るりこん) `#0b346e`
+    - [http://nipponcolors.com/#rurikon](http://nipponcolors.com/#rurikon)
+    - [http://www.colorhexa.com/0b346e](http://www.colorhexa.com/0b346e)
+
 ## 制作にあたって
 
 - [環境構築について](https://github.com/featherplain/wct2015/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
