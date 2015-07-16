@@ -41,16 +41,14 @@
 
 #### WordCamp Base Redux
 
-デフォルトで必要最低限スタイルが当てられているので、これを継承して、Jetpack で スタイルを上書きする形でカスタム CSS を設定
+- デフォルトで必要最低限スタイルが当てられているので、Jetpack の カスタム CSS でスタイルを上書きする
+- foundation を活用すると良い
+- twentyfourteen や thirteen のように genericon が入っていないので、アイコンは画像で用意する
 
 #### 参考サイト
 
-同テーマで作られたものだと、
-
 - [https://la.wordcamp.org/2015/](https://la.wordcamp.org/2015/)
 - [https://montreal.wordcamp.org/2015/](https://montreal.wordcamp.org/2015/)
-
-あたりがウィジェットをうまく使ってきれいに作られているので、参考にする
 
 その他の WordCamp サイトは[こちら](https://github.com/featherplain/wct2015/wiki/%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99)
 
