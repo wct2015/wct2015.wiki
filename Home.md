@@ -13,7 +13,7 @@
 #### WordCamp Base Redux
 
 - デフォルトで必要最低限スタイルが当てられているので、Jetpack の カスタム CSS でスタイルを上書きする
-- foundation を活用すると良い
+- Media Query, Grid のレイアウトは foundation を活用すると良い
 - twentyfourteen や thirteen のように genericon が入っていないので、アイコンは画像で用意する
 
 #### 参考サイト
