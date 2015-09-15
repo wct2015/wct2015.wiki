@@ -2,11 +2,11 @@
 
 ## 制作にあたって
 
-- [環境構築について](https://github.com/featherplain/wct2015/wiki/%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+- [[環境構築について]]
 - [コーディングルール](https://github.com/featherplain/wct2015/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%AB)
 - [[Slack & GitHub 運用方法]]
-- [コンテンツの表記について](https://github.com/featherplain/wct2015/wiki/%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E3%81%AE%E8%A1%A8%E8%A8%98%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
-- [参考資料](https://github.com/featherplain/wct2015/wiki/%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99)
+- [[コンテンツの表記について]]
+- [[参考資料]]
 
 ### ベースのテーマ
 
@@ -14,7 +14,6 @@
 
 - デフォルトで必要最低限スタイルが当てられているので、Jetpack の カスタム CSS でスタイルを上書きする
 - Media Query, Grid のレイアウトは foundation を活用すると良い
-- twentyfourteen や thirteen のように genericon が入っていないので、アイコンは画像で用意する
 
 #### 参考サイト
 
