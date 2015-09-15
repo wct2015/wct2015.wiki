@@ -52,6 +52,8 @@
 
 ### 今年のわぷー
 
+[書道家わぷー](https://tokyo.wordcamp.org/2015/wapuu/)
+
 ### テーマカラー
 
 - 白 `#ffffff`
